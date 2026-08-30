@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>التحاليل اليومية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div>
+        <h1>التحاليل اليومية</h1>
+        <p>حدد حالة كل تحليل ثم أنشئ رسالة واتساب.</p>
+      </div>
+      <button id="installBtn" class="secondary hidden">تثبيت التطبيق</button>
+    </header>
+
+    <section class="date-card">
+      <label for="date">التاريخ</label>
+      <input id="date" type="date">
+    </section>
+
+    <div class="add-lab-wrap">
+      <button id="addLabBtn" class="add-lab">＋ إضافة تحليل</button>
+    </div>
+    <section id="labs" class="labs"></section>
+
+    <section class="preview-card">
+      <div class="preview-head">
+        <h2>معاينة الرسالة</h2>
+        <button id="copyBtn" class="secondary">نسخ</button>
+      </div>
+      <pre id="preview"></pre>
+      <button id="whatsappBtn" class="whatsapp">فتح واتساب وإرسال الرسالة</button>
+    </section>
+
+    <button id="resetBtn" class="reset">إعادة ضبط اليوم</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
